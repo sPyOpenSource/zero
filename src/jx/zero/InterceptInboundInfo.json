@@ -22,7 +22,7 @@
                 "name": "getServiceObject",
                 "type": "VMObject"
             },
-            {"comment": "289"},
+            {"comment": "743"},
             {
                 "name": "getFirstParameter",
                 "arguments": [{

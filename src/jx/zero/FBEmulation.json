@@ -26,17 +26,17 @@
                 "name": "getBitsPerPixel",
                 "type": "int"
             },
-            {"comment": "269"},
+            {"comment": "723"},
             {
                 "name": "update",
                 "type": "void"
             },
-            {"comment": "270"},
+            {"comment": "724"},
             {
                 "name": "inputDevicesAvailable",
                 "type": "boolean"
             },
-            {"comment": "271"},
+            {"comment": "725"},
             {
                 "name": "checkEvent",
                 "arguments": [{

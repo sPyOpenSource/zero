@@ -20,7 +20,7 @@
                 ],
                 "type": "void"
             },
-            {"comment": "253"},
+            {"comment": "707"},
             {
                 "name": "load",
                 "arguments": [{
@@ -29,7 +29,7 @@
                 }],
                 "type": "int"
             },
-            {"comment": "254"},
+            {"comment": "708"},
             {
                 "name": "setInheritThread",
                 "arguments": [{

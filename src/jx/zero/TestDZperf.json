@@ -4,16 +4,16 @@
         "language": "java"
     },
     {"type": "import jx.zero.scheduler.HighLevelScheduler"},
-    {"comment": "350"},
+    {"comment": "804"},
     {
         "extends": " Portal ",
         "children": [
-            {"comment": "351"},
+            {"comment": "805"},
             {
                 "name": "emptyMethod",
                 "type": "void"
             },
-            {"comment": "352"},
+            {"comment": "806"},
             {
                 "name": "prepareSchedulerMethod_registered_",
                 "arguments": [

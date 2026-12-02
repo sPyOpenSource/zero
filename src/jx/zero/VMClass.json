@@ -21,7 +21,7 @@
                 }],
                 "type": "boolean"
             },
-            {"comment": "353"},
+            {"comment": "807"},
             {
                 "name": "getInstanceSize",
                 "type": "int"

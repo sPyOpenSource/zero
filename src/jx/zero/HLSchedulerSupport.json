@@ -3,13 +3,13 @@
         "package": " jx.zero",
         "language": "java"
     },
-    {"comment": "273"},
+    {"comment": "727"},
     {
         "extends": " Portal ",
         "children": [
-            {"comment": "274"},
-            {"comment": "275"},
-            {"comment": "276"},
+            {"comment": "728"},
+            {"comment": "729"},
+            {"comment": "730"},
             {
                 "name": "activateThread",
                 "arguments": [{
@@ -18,9 +18,9 @@
                 }],
                 "type": "void"
             },
-            {"comment": "277"},
-            {"comment": "278"},
-            {"comment": "279"},
+            {"comment": "731"},
+            {"comment": "732"},
+            {"comment": "733"},
             {
                 "name": "activateService",
                 "arguments": [{
@@ -29,18 +29,18 @@
                 }],
                 "type": "boolean"
             },
-            {"comment": "280"},
-            {"comment": "281"},
+            {"comment": "734"},
+            {"comment": "735"},
             {
                 "name": "yield",
                 "type": "void"
             },
-            {"comment": "282"},
+            {"comment": "736"},
             {
                 "name": "clearMyRunnableFlag",
                 "type": "void"
             },
-            {"comment": "283"},
+            {"comment": "737"},
             {
                 "name": "getTimeBaseInMicros",
                 "type": "int"
@@ -71,7 +71,7 @@
                 ],
                 "type": "void"
             },
-            {"comment": "284"},
+            {"comment": "738"},
             {
                 "name": "storeThreadInfo",
                 "arguments": [
@@ -94,7 +94,7 @@
                 }],
                 "type": "Object"
             },
-            {"comment": "285"},
+            {"comment": "739"},
             {
                 "name": "dumpThread",
                 "arguments": [{

@@ -4,13 +4,13 @@
         "language": "java"
     },
     {"type": "import jx.zero.CPUState"},
-    {"comment": "388"},
+    {"comment": "842"},
     {
         "children": [
-            {"comment": "389"},
-            {"comment": "390"},
-            {"comment": "391"},
-            {"comment": "392"},
+            {"comment": "843"},
+            {"comment": "844"},
+            {"comment": "845"},
+            {"comment": "846"},
             {
                 "name": "interrupted",
                 "arguments": [{

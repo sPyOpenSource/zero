@@ -61,7 +61,7 @@
                 "name": "state",
                 "type": "int"
             },
-            {"comment": "272"}
+            {"comment": "726"}
         ],
         "modifier": ["public"],
         "name": "FBEmulationEvent ",
