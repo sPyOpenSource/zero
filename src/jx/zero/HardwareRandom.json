@@ -1,0 +1,22 @@
+[
+    {
+        "package": " jx.zero",
+        "language": "java"
+    },
+    {
+        "extends": " Portal ",
+        "children": [
+            {
+                "name": "read",
+                "arguments": [{
+                    "name": "words",
+                    "type": "int[]"
+                }],
+                "type": "int"
+            }
+        ],
+        "modifier": ["public"],
+        "name": " HardwareRandom ",
+        "type": " interface"
+    }
+]

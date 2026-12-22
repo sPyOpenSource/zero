@@ -60,6 +60,9 @@ public interface CPUManager extends Portal {
     // move this to a portal that is not that easyly accessible
     void reboot();
 
+    /** switch the computer off; does not return */
+    void powerOff();
+
     // stack frame information
     int getStackDepth();
     String getStackFrameClassName(int depth);
